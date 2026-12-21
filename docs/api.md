@@ -109,5 +109,7 @@ Permintaan `POST /api/orders`:
 ```
 
 Status awal otomatis `received`. Jawaban `201` memberikan objek pesanan dengan data pelanggan di properti `data`.
+Biaya dihitung di server dengan tarif `LAUNDRY_PRICE_PER_KG` (default Rp15.000/kg), lalu disimpan sebagai `price_per_kg` dan `total_price` agar harga pada struk/riwayat sesuai saat pesanan dibuat. Berat menerima maksimal dua angka desimal. Nilai harga dari klien tidak digunakan; jika berat diubah melalui `PATCH`, total dihitung ulang memakai tarif pesanan tersebut. Struk dapat dicetak dari antrean maupun riwayat pelanggan melalui tombol **Cetak**.
+Pesanan dapat memakai `fulfillment_method` bernilai `pickup` atau `delivery`. Untuk `delivery`, `destination_address` wajib diisi; `pickup` tidak memerlukan alamat tujuan dan menjadi default jika metode tidak dikirim. Alamat pelanggan yang tersimpan di profil tidak otomatis dianggap sebagai alamat tujuan.
 
 Jalankan koleksi Postman `postman/Laundry-API.postman_collection.json`; request login menyimpan token secara otomatis ke collection variable.

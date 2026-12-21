@@ -13,6 +13,10 @@ class Order extends Model
     protected $fillable = [
         'customer_id',
         'weight',
+        'price_per_kg',
+        'total_price',
+        'fulfillment_method',
+        'destination_address',
         'service_type',
         'notes',
         'category',
@@ -23,6 +27,8 @@ class Order extends Model
 
     protected $casts = [
         'weight' => 'decimal:2',
+        'price_per_kg' => 'integer',
+        'total_price' => 'integer',
         'is_paid' => 'boolean',
     ];
 

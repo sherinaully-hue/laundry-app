@@ -61,7 +61,7 @@ class CustomerController extends Controller
     {
         return response()->json([
             'customer' => $customer,
-            'data' => $customer->orders()->latest()->paginate(20),
+            'data' => $customer->orders()->with('customer')->latest()->paginate(20),
         ]);
     }
 

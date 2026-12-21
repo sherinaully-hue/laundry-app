@@ -294,7 +294,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"customer_id\": {{customer_id}},\n  \"weight\": 3.5,\n  \"service_type\": \"regular\",\n  \"notes\": \"Kemeja putih terkena kopi\",\n  \"category\": \"stain\",\n  \"care_instructions\": \"Pisahkan dan periksa bahan sebelum dicuci.\",\n  \"is_paid\": true\n}",
+              "raw": "{\n  \"customer_id\": {{customer_id}},\n  \"weight\": 3.5,\n  \"service_type\": \"regular\",\n  \"fulfillment_method\": \"pickup\",\n  \"destination_address\": null,\n  \"notes\": \"Kemeja putih terkena kopi\",\n  \"category\": \"stain\",\n  \"care_instructions\": \"Pisahkan dan periksa bahan sebelum dicuci.\",\n  \"is_paid\": true\n}",
               "options": {
                 "raw": {
                   "language": "json"

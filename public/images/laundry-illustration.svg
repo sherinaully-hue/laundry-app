@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Keranjang laundry ceria</title>
+  <circle cx="64" cy="64" r="61" fill="#eaf2ff"/>
+  <circle cx="27" cy="35" r="5" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+  <circle cx="99" cy="37" r="7" fill="#fff" stroke="#93c5fd" stroke-width="2"/>
+  <circle cx="91" cy="23" r="3" fill="#bfdbfe"/>
+  <path d="m43 38 9-12 12 7 12-7 9 12-8 9-6-5v18H57V42l-6 5z" fill="#fff" stroke="#2563eb" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="60" cy="43" r="2" fill="#173b73"/>
+  <circle cx="69" cy="43" r="2" fill="#173b73"/>
+  <path d="M60 49q4 4 8 0" fill="none" stroke="#f08b72" stroke-linecap="round" stroke-width="2"/>
+  <path d="M29 61h70l-7 47H36z" fill="#60a5fa" stroke="#1d4ed8" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="25" y="56" width="78" height="13" rx="6.5" fill="#dbeafe" stroke="#1d4ed8" stroke-width="4"/>
+  <path d="m45 74-3 23m18-23-1 23m18-23 1 23" stroke="#bfdbfe" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="85" cy="85" r="3" fill="#fff"/>
+  <path d="M80 91q5 5 10 0" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2"/>
+</svg>

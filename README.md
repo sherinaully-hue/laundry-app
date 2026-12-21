@@ -1,6 +1,6 @@
 # Laundry API
 
-Implementasi Laravel 10 untuk Kasus 2 (Laundry). Aplikasi ini mencakup pencatatan pelanggan dan pesanan, pengelolaan antrean, status cucian, riwayat pelanggan, login staf dengan token Sanctum, dan saran perawatan OmniRoute yang harus ditinjau sebelum disimpan.
+Implementasi Laravel 10 untuk Kasus 2 (Laundry). Aplikasi ini mencakup pencatatan pelanggan dan pesanan, tarif Rp15.000/kg, pilihan antar atau ambil sendiri dengan alamat tujuan, struk siap cetak, pengelolaan antrean, status cucian, riwayat pelanggan, login staf dengan token Sanctum, dan saran perawatan OmniRoute yang harus ditinjau sebelum disimpan.
 
 ## Menjalankan aplikasi di Windows/XAMPP
 
